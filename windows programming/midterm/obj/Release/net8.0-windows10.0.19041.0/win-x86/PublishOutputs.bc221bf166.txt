@@ -1,2 +1,0 @@
-c:\Users\1\Documents\Github\Programs\windows programming\Midterm\bin\pub-x86\Interconnect.pdb
-c:\Users\1\Documents\Github\Programs\windows programming\Midterm\bin\pub-x86\Interconnect.exe

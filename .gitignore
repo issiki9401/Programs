@@ -1,28 +1,57 @@
-﻿
-# C++ build artifacts
+﻿# C / C++ build artifacts
 *.exe
 *.obj
 *.o
+*.out
 *.ilk
 *.pdb
 output/
 
-# Visual Studio / editor
- .vscode/
+# Visual Studio / .NET / C#
+bin/
+obj/
 .vs/
 *.user
 *.suo
+publish/
+
+# Android / Gradle / CMake
+build/
+.cxx/
+.gradle/
+local.properties
+*.apk
+*.aab
+*.class
+*.dex
+windows programming/midterm/tools-setup/gradle-8.9/
+windows programming/midterm/AllArchStub/res/*.exe.gz
+
+# FPGA / Intel Quartus
+FPGA_lab/**/db/
+FPGA_lab/**/incremental_db/
+FPGA_lab/**/output_files/
+FPGA_lab/**/simulation/
+*.qws
+*.bak
+cr_ie_info.json
+
+# VS Code / Editor
+.vscode/
 
 # Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 venv/
+.venv/
+
+# Env & Archives
 .env
+.env.*
+*.zip
 
 # OS
 .DS_Store
 Thumbs.db
-
-
-*.zip
-
